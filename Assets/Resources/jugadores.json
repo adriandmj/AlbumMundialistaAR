@@ -1,0 +1,169 @@
+{
+  "jugadores": [
+    {
+      "codigo": "ALG16",
+      "nombre": "SAÏD BENRAHMA",
+      "pais": "Argelia",
+      "posicion": "DELANTERO",
+      "nacimiento": "10/08/1995",
+      "altura": "1.72 m",
+      "peso": "70 kg",
+      "equipo": "NEOM SC (KSA)",
+      "stats": [
+        80,
+        78,
+        76,
+        84,
+        38,
+        64
+      ],
+      "descripcionJugada": "Disparo con efecto al segundo palo",
+      "jugada": [
+        -0.03,
+        0.004,
+        -0.04,
+        -0.07,
+        0.05,
+        0.0,
+        0.04,
+        0.07,
+        0.04,
+        0.015,
+        0.015,
+        0.085
+      ]
+    },
+    {
+      "codigo": "BEL16",
+      "nombre": "JÉRÉMY DOKU",
+      "pais": "Bélgica",
+      "posicion": "DELANTERO",
+      "nacimiento": "27/05/2002",
+      "altura": "1.73 m",
+      "peso": "68 kg",
+      "equipo": "MANCHESTER CITY FC (ENG)",
+      "stats": [
+        93,
+        70,
+        74,
+        90,
+        32,
+        66
+      ],
+      "descripcionJugada": "Recorte por la banda y tiro cruzado",
+      "jugada": [
+        0.04,
+        0.004,
+        -0.04,
+        0.08,
+        0.02,
+        0.02,
+        -0.05,
+        0.06,
+        0.03,
+        -0.02,
+        0.02,
+        0.085
+      ]
+    },
+    {
+      "codigo": "USA7",
+      "nombre": "ANTONEE ROBINSON",
+      "pais": "Estados Unidos",
+      "posicion": "DEFENSA",
+      "nacimiento": "08/08/1997",
+      "altura": "1.83 m",
+      "peso": "70 kg",
+      "equipo": "FULHAM FC (ENG)",
+      "stats": [
+        88,
+        55,
+        72,
+        74,
+        74,
+        76
+      ],
+      "descripcionJugada": "Centro elevado desde la banda",
+      "jugada": [
+        0.06,
+        0.004,
+        0.0,
+        0.05,
+        0.09,
+        0.03,
+        0.0,
+        0.09,
+        0.06,
+        -0.01,
+        0.02,
+        0.085
+      ]
+    },
+    {
+      "codigo": "URU7",
+      "nombre": "MATHÍAS OLIVERA",
+      "pais": "Uruguay",
+      "posicion": "DEFENSA",
+      "nacimiento": "31/10/1997",
+      "altura": "1.84 m",
+      "peso": "78 kg",
+      "equipo": "SSC NAPOLI (ITA)",
+      "stats": [
+        76,
+        50,
+        66,
+        66,
+        78,
+        80
+      ],
+      "descripcionJugada": "Balón largo que termina en remate",
+      "jugada": [
+        -0.06,
+        0.004,
+        -0.03,
+        -0.02,
+        0.1,
+        0.0,
+        0.02,
+        0.08,
+        0.05,
+        0.02,
+        0.025,
+        0.085
+      ]
+    },
+    {
+      "codigo": "POR14",
+      "nombre": "JOÃO NEVES",
+      "pais": "Portugal",
+      "posicion": "MEDIO",
+      "nacimiento": "27/09/2004",
+      "altura": "1.74 m",
+      "peso": "66 kg",
+      "equipo": "PARIS SAINT-GERMAIN FC (FRA)",
+      "stats": [
+        74,
+        68,
+        82,
+        84,
+        72,
+        66
+      ],
+      "descripcionJugada": "Pase filtrado y disparo raso",
+      "jugada": [
+        0.0,
+        0.004,
+        -0.05,
+        -0.05,
+        0.004,
+        0.0,
+        0.05,
+        0.03,
+        0.04,
+        -0.015,
+        0.01,
+        0.085
+      ]
+    }
+  ]
+}
