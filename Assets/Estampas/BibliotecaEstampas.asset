@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: BibliotecaEstampas
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5706362081969596818
+  m_GuidHigh: 2044855048936335263
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4861925480918291521
+      m_GuidHigh: 2394762738728653970
+    m_SerializedTextureGuid:
+      m_GuidLow: 12854544155813784981
+      m_GuidHigh: 3604061519927636857
+    m_Size: {x: 0.049, y: 0.06328526}
+    m_SpecifySize: 1
+    m_Name: ALG16
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4863224893009684464
+      m_GuidHigh: 11855962803150227876
+    m_SerializedTextureGuid:
+      m_GuidLow: 11769107894733677131
+      m_GuidHigh: 18155756179832967467
+    m_Size: {x: 0.049, y: 0.064816795}
+    m_SpecifySize: 1
+    m_Name: BEL16
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5404411585591071394
+      m_GuidHigh: 11847431719331092642
+    m_SerializedTextureGuid:
+      m_GuidLow: 10476606846883181819
+      m_GuidHigh: 584199482706645352
+    m_Size: {x: 0.049, y: 0.06538741}
+    m_SpecifySize: 1
+    m_Name: USA7
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4879451599888404577
+      m_GuidHigh: 7303876373088446908
+    m_SerializedTextureGuid:
+      m_GuidLow: 9927272066725669867
+      m_GuidHigh: 10637746355213380794
+    m_Size: {x: 0.049, y: 0.0646568}
+    m_SpecifySize: 1
+    m_Name: POR14
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5557180274447679963
+      m_GuidHigh: 8595986837079100548
+    m_SerializedTextureGuid:
+      m_GuidLow: 4671574699841632802
+      m_GuidHigh: 15084692579258358906
+    m_Size: {x: 0.049, y: 0.063677415}
+    m_SpecifySize: 1
+    m_Name: URU7
+    m_Texture: {fileID: 0}
